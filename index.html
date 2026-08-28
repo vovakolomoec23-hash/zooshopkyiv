@@ -1,18 +1,39 @@
 <!doctype html>
 <html lang="uk">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zoo Shop — Інтерактивна іграшка-кормушка</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zoo Shop Kyiv — Інтерактивна іграшка-кормушка</title>
+<meta name="description" content="Інтерактивна іграшка-кормушка для собак. Акційна ціна 199 грн.">
 <style>
-:root{--olive:#294414;--deep:#18320d;--lime:#c9df00;--cream:#f7f5ed;--text:#1d2a18}*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff}.wrap{max-width:1180px;margin:auto;padding:0 20px}.top{padding:18px 0;background:#fff}.topin{display:flex;align-items:center;justify-content:space-between;gap:20px}.brandBlock{display:flex;align-items:center;flex:0 0 auto}.brandImg{display:block;width:390px;height:96px;object-fit:contain;object-position:left center}.trust{display:flex;gap:28px;font-size:13px;font-weight:700}.hero{background:linear-gradient(110deg,#fbfaf5,#eef2df);padding:50px 0}.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}.badge{display:inline-block;background:#e6edc5;border-radius:20px;padding:8px 14px;font-weight:800;font-size:14px}.hero h1{font-size:56px;line-height:.98;margin:18px 0 8px;color:var(--olive)}.hero h2{font-size:24px;color:#86a900;margin:0 0 22px}.checks{padding:0;margin:0 0 25px;list-style:none;font-size:18px;line-height:1.65}.checks li:before{content:'✓';font-weight:900;color:#a8bf00;margin-right:10px}.offer{background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 10px 30px #24380d18;max-width:560px}.prices{display:flex;align-items:center;gap:24px}.new{font-size:54px;font-weight:900;color:#fff;background:var(--deep);border-radius:14px;padding:7px 18px}.old{font-size:31px;color:#777;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:#e33}.cta{display:block;text-align:center;background:var(--lime);color:#17240e;text-decoration:none;font-weight:900;font-size:20px;border-radius:12px;padding:17px;margin-top:14px}.contacts{display:flex;gap:10px;margin-top:10px}.contact{flex:1;text-align:center;text-decoration:none;color:#fff;font-weight:800;border-radius:10px;padding:13px 8px;font-size:14px}.tg{background:#159bd7}.phone{background:#299b34}.heroImg{width:100%;border-radius:24px;object-fit:cover;max-height:560px}.benefits{background:var(--deep);color:#fff;padding:28px 0}.benefitGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;text-align:center}.benefit{padding:10px;border-right:1px solid #ffffff33}.benefit:last-child{border:0}.ico{font-size:30px;color:var(--lime)}.benefit b{display:block;margin:7px 0}.section{padding:60px 0}.section h2{text-align:center;color:var(--olive);font-size:36px;margin:0 0 28px}.how{display:grid;grid-template-columns:1fr 1.4fr;gap:30px;align-items:center}.how img{width:100%;border-radius:18px}.how p{font-size:18px;line-height:1.55}.steps{list-style:none;padding:0}.steps li{margin:16px 0;font-weight:800}.adjust{background:var(--cream)}.adjustGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.adjust img{width:100%;border-radius:14px}.adjust figcaption{text-align:center;font-weight:700;font-size:13px;margin-top:6px}.spec{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.spec ul{line-height:1.8;font-size:17px}.spec img{width:100%;border-radius:18px}.bottom{background:var(--deep);color:#fff;border-radius:24px;padding:30px}.bottomGrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:center}.bottom h2{text-align:left;color:#fff;margin:0;font-size:28px}.bottom .new{display:inline-block;font-size:44px}.footer{text-align:center;padding:30px 0;color:#53614c}.muted{color:#7c8776}@media(max-width:800px){.trust{display:none}.heroGrid,.how,.spec,.bottomGrid{grid-template-columns:1fr}.hero h1{font-size:40px}.benefitGrid{grid-template-columns:repeat(2,1fr)}.adjustGrid{grid-template-columns:repeat(2,1fr)}.bottom h2{text-align:center}.hero{padding:30px 0}.section{padding:40px 0}.contacts{flex-direction:column}}
-</style></head>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:#f6f3eb;font-family:Arial,sans-serif}
+  .page{position:relative;width:min(100%,1024px);margin:0 auto;background:#fff;line-height:0}
+  .page img{display:block;width:100%;height:auto}
+  .hotspot{position:absolute;display:block;z-index:10;border-radius:12px}
+  /* Верхні кнопки */
+  .order-top{left:3.2%;top:34.6%;width:41.2%;height:3.6%}
+  .tg-top{left:3.2%;top:39.1%;width:21.4%;height:3.7%}
+  .tel-top{left:25.6%;top:39.1%;width:19.0%;height:3.7%}
+  /* Нижні кнопки */
+  .order-bottom{left:61.4%;top:91.9%;width:35.2%;height:2.8%}
+  .tg-bottom{left:61.4%;top:94.9%;width:17.5%;height:2.5%}
+  .tel-bottom{left:79.0%;top:94.9%;width:17.6%;height:2.5%}
+  .hotspot:focus{outline:3px solid rgba(0,120,255,.6);outline-offset:2px}
+  @media(max-width:600px){
+    .page{width:100%}
+  }
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap topin"><div class="brandBlock"><img class="brandImg" src="assets/brand-header.jpeg" alt="ZOOSHOPKYIV SHOP KYIV — Турбота, яка робить їх щасливішими"></div><div class="trust"><span>🚚 Швидка доставка<br>по всій Україні</span><span>🛡 Гарантія якості<br>та повернення</span><span>🐾 Турбота<br>про ваших улюбленців</span></div></div></header>
-<section class="hero"><div class="wrap heroGrid"><div><span class="badge">🐾 ДЛЯ СОБАК УСІХ ПОРІД</span><h1>ІНТЕРАКТИВНА<br>ІГРАШКА-КОРМУШКА</h1><h2>РОЗУМНА ГРА — СМАЧНА НАГОРОДА!</h2><ul class="checks"><li>Видає корм поступово під час гри</li><li>Займає собаку надовго</li><li>Сприяє повільному та здоровому харчуванню</li><li>Зменшує стрес і нудьгу</li><li>Підходить для всіх порід собак</li></ul><div class="offer"><div style="color:#e22;font-weight:900;font-size:18px">АКЦІЯ −50%</div><div class="prices"><span class="new">199 грн</span><span class="old">398 грн</span></div><a class="cta" href="#order">🛒 ЗАМОВИТИ ЗА 199 ГРН</a><div class="contacts"><a class="contact tg" href="https://t.me/ZooShopKyiv" target="_blank">✈️ Написати в Telegram<br>@ZooShopKyiv</a><a class="contact phone" href="tel:+380936597027">📞 Зателефонувати<br>093 659 70 27</a></div></div></div><img class="heroImg" src="assets/product3.webp" alt="Інтерактивна іграшка-кормушка для собак"></div></section>
-<section class="benefits"><div class="wrap benefitGrid"><div class="benefit"><div class="ico">🍃</div><b>ЕКОЛОГІЧНИЙ МАТЕРІАЛ</b><small>Безпечний для улюбленців</small></div><div class="benefit"><div class="ico">🛡</div><b>МІЦНИЙ ПЛАСТИК</b><small>Стійкий до пошкоджень</small></div><div class="benefit"><div class="ico">✨</div><b>СУЧАСНИЙ ДИЗАЙН</b><small>Стильний вигляд</small></div><div class="benefit"><div class="ico">💧</div><b>ЛЕГКИЙ ДОГЛЯД</b><small>Просто миється</small></div><div class="benefit"><div class="ico">🐾</div><b>ДЛЯ ВСІХ ПОРІД</b><small>Малих, середніх і великих</small></div></div></section>
-<section class="section"><div class="wrap how"><div><h2 style="text-align:left">ЯК ЦЕ ПРАЦЮЄ?</h2><p>Наповніть іграшку кормом або ласощами. Собака катає її лапами чи носом, і смаколики поступово випадають через отвір.</p><ul class="steps"><li>🧠 РОЗВИВАЄ ІНТЕЛЕКТ</li><li>⏱ ЗАЙМАЄ НАДОВГО</li><li>🍽 СПРИЯЄ ПОВІЛЬНОМУ ХАРЧУВАННЮ</li><li>💚 ЗНИЖУЄ СТРЕС ТА НУДЬГУ</li></ul></div><img src="assets/product4.webp" alt="Собака грається з іграшкою"></div></section>
-<section class="section adjust"><div class="wrap"><h2>РЕГУЛЮЙТЕ СКЛАДНІСТЬ</h2><p style="text-align:center">Змінюйте розмір отвору, щоб контролювати, як швидко випадає корм.</p><div class="adjustGrid"><figure><img src="assets/product5.webp"><figcaption>Закрито</figcaption></figure><figure><img src="assets/product5.webp"><figcaption>Малий отвір</figcaption></figure><figure><img src="assets/product5.webp"><figcaption>Середній отвір</figcaption></figure><figure><img src="assets/product5.webp"><figcaption>Великий отвір</figcaption></figure><figure><img src="assets/product5.webp"><figcaption>Нестандартний отвір</figcaption></figure></div></div></section>
-<section class="section"><div class="wrap spec"><div><h2 style="text-align:left">ХАРАКТЕРИСТИКИ</h2><ul><li>Тип: інтерактивна іграшка-кормушка</li><li>Матеріал: пластик</li><li>Форма: овал</li><li>Вид тварин: собаки</li><li>Стійкість до вологи: так</li><li>Легкість у догляді: так</li><li>Розмір: 15 × 9 × 9 см</li><li>Вага: 190 г</li><li>Колір: зелений</li></ul></div><img src="assets/product6.webp" alt="Розміри іграшки"></div></section>
-<section class="section" id="order"><div class="wrap bottom"><div class="bottomGrid"><h2>ЗАМОВТЕ ЗІ ЗНИЖКОЮ 50% ПРЯМО ЗАРАЗ!</h2><div><span class="new">199 грн</span><span class="old" style="color:#fff;margin-left:10px">398 грн</span></div><div><a class="cta" href="tel:+380936597027">ЗАМОВИТИ ЗА 199 ГРН</a><div class="contacts"><a class="contact tg" href="https://t.me/ZooShopKyiv" target="_blank">✈️ @ZooShopKyiv</a><a class="contact phone" href="tel:+380936597027">📞 Зателефонувати<br>093 659 70 27</a></div></div></div></div></section>
-<footer class="footer">🚚 Швидка доставка по Україні &nbsp; • &nbsp; 💳 Оплата при отриманні або онлайн &nbsp; • &nbsp; 🛡 Гарантія якості<br><br><b>🐾 ZOO SHOP — турбота про ваших улюбленців</b></footer>
-</body></html>
+<main class="page">
+  <img src="assets/landing-final.png" alt="Zoo Shop Kyiv — інтерактивна іграшка-кормушка для собак, 199 грн">
+  <a class="hotspot order-top" href="https://t.me/ZooShopKyiv" aria-label="Замовити за 199 грн у Telegram"></a>
+  <a class="hotspot tg-top" href="https://t.me/ZooShopKyiv" aria-label="Написати в Telegram @ZooShopKyiv"></a>
+  <a class="hotspot tel-top" href="tel:+380936597027" aria-label="Зателефонувати 093 659 70 27"></a>
+  <a class="hotspot order-bottom" href="https://t.me/ZooShopKyiv" aria-label="Замовити за 199 грн у Telegram"></a>
+  <a class="hotspot tg-bottom" href="https://t.me/ZooShopKyiv" aria-label="Написати в Telegram @ZooShopKyiv"></a>
+  <a class="hotspot tel-bottom" href="tel:+380936597027" aria-label="Зателефонувати 093 659 70 27"></a>
+</main>
+</body>
+</html>
